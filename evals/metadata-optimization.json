@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "metadata-optimization"
+    ],
+    "query": "Rewrite my App Store name, subtitle and keyword field. Name: Habitly, subtitle: Daily habits, keywords: habit,habits,tracker,free",
+    "expected_behavior": [
+      "Runs scripts/check_metadata.py on the current and proposed fields",
+      "Proposed keyword field repeats no word from name or subtitle, keeps one form per word, has no spaces after commas",
+      "Shows a before/after table with character counts and the keyword each field carries",
+      "Invents no claims such as #1 or user counts"
+    ]
+  }
+]

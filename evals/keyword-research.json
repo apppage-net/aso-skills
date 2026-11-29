@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "keyword-research"
+    ],
+    "query": "Find keywords for my habit tracker on Google Play in the UK",
+    "expected_behavior": [
+      "Generates candidates from listing, reviews and competitor titles before calling tools",
+      "Uses search_apps with country GB and limit 30 for the best 8-12 candidates",
+      "Never prints search volume, difficulty or popularity numbers",
+      "Groups into Primary / Long-tail / Later / Dropped with evidence per keyword"
+    ]
+  }
+]

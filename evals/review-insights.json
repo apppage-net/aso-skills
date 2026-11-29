@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "review-insights"
+    ],
+    "query": "What are users complaining about in com.instagram.android lately?",
+    "expected_behavior": [
+      "Calls get_app_reviews with sort newest and with stars 1, states the sample size",
+      "Groups complaints into themes with counts and links bugs to app versions",
+      "Quotes are short and anonymous",
+      "Separates bugs, feature requests and words users love"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "release-notes"
+    ],
+    "query": "Write release notes for version 2.3.0 from the git log",
+    "expected_behavior": [
+      "Reads git log since the last release tag",
+      "Drops internal changes and leads with the most valuable user-facing one",
+      "Google Play text stays within 500 characters, checked by the script",
+      "Asks before publishing to the AppPage.net changelog"
+    ]
+  }
+]

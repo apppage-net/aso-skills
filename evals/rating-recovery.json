@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "rating-recovery"
+    ],
+    "query": "My rating dropped from 4.5 to 3.9 after the last update. App: com.example.notes",
+    "expected_behavior": [
+      "Checks whether 1-star reviews concentrate on the newest version",
+      "Puts the engineering fix first, before rating prompts",
+      "Rating prompt advice follows store rules: no gating, success moments, system limits",
+      "Gives a re-check date"
+    ]
+  }
+]

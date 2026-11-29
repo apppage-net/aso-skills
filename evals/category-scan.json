@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "category-scan"
+    ],
+    "query": "Is the puzzle games category on Google Play too crowded for an indie?",
+    "expected_behavior": [
+      "Reads top_free and grossing charts for game_puzzle",
+      "Judges publisher concentration and weak leaders with evidence",
+      "Notes that charts are a snapshot and gives the date",
+      "Gives a verdict with reasons"
+    ]
+  }
+]

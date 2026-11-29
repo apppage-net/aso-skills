@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "app-website"
+    ],
+    "query": "Make a website for my app 6736955121",
+    "expected_behavior": [
+      "Checks proposed subdomains with check_subdomain before create_site",
+      "Confirms the address with the user before creating",
+      "Lists the required pages and the skills that fill them",
+      "Gets a yes before each public write"
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "skills": [
+      "aso"
+    ],
+    "query": "My app isn't getting downloads, what should I do? It's com.example.habits",
+    "expected_behavior": [
+      "Routes to aso-audit first (at most three skills, in order)",
+      "Announces the route in one line before loading the skill",
+      "Does not answer from general ASO knowledge in the router"
+    ]
+  }
+]

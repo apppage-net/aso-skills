@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "developer-portfolio"
+    ],
+    "query": "Review all apps of the developer Wikimedia Foundation on Google Play",
+    "expected_behavior": [
+      "Calls get_developer_apps with the developer name",
+      "Segments apps into stars, fixable, long tail and risk with evidence",
+      "Flags apps not updated in 12+ months",
+      "Suggests cross-promotion pairs"
+    ]
+  }
+]

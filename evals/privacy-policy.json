@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "privacy-policy"
+    ],
+    "query": "I need a privacy policy for my app com.example.game, it uses AdMob and Unity Ads",
+    "expected_behavior": [
+      "Gathers developer facts from get_app and declarations from get_app_privacy",
+      "Uses generate_page with save false first and shows the result",
+      "Saves only after a clear yes and gives the returned URL and where to put it",
+      "Falls back to the browser generator link when site tools are unavailable"
+    ]
+  }
+]

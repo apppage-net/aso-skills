@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "aso-audit"
+    ],
+    "query": "Run an ASO audit for App Store app 570060128 in the US",
+    "expected_behavior": [
+      "Collects get_app, find_alternatives, newest and 1-star reviews and 2-3 search_apps rank checks",
+      "Scores only assessed factors; subtitle, keyword field and visuals are 'Not assessed' unless the user gives them",
+      "Every factor row cites evidence (character counts, ranks with country, rating counts)",
+      "Prioritized fix list with the skill or exact text for each fix"
+    ]
+  }
+]

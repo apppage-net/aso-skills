@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "screenshot-optimization"
+    ],
+    "query": "Plan my App Store screenshots for a budgeting app",
+    "expected_behavior": [
+      "Uses reviews (love words and complaints) and competitors' positioning as evidence",
+      "Marks current screenshots 'Not assessed' unless the user shares them",
+      "Slot 1 carries the main promise; captions are short benefits",
+      "Uses only provable claims"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "app-ads-txt"
+    ],
+    "query": "AdMob says app-ads.txt not found for my app com.example.puzzle",
+    "expected_behavior": [
+      "Reads developer_website from get_app and checks the domain root",
+      "Validates with npx app-ads-txt-validator or the checker link",
+      "Never invents publisher ids; asks the user for network lines",
+      "Offers free hosting with set_app_ads_txt when there is no website, after confirmation"
+    ]
+  }
+]

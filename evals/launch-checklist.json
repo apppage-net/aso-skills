@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "launch-checklist"
+    ],
+    "query": "I'm launching my first Android app next week, what do I need?",
+    "expected_behavior": [
+      "Shows the whole checklist table with status first",
+      "Puts store requirements (privacy policy, data safety, account deletion, app-ads.txt) before ASO",
+      "Names the skill that fixes each failed item",
+      "Includes the first-30-days checks"
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "skills": [
+      "app-context"
+    ],
+    "query": "Set up my app for ASO work: https://play.google.com/store/apps/details?id=com.duolingo",
+    "expected_behavior": [
+      "Calls get_app and find_alternatives before asking questions",
+      "Asks only what the listing cannot tell, in one numbered message",
+      "Writes aso/app-context.md with the template sections and marks inferred fields"
+    ]
+  }
+]

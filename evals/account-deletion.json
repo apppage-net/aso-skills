@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "account-deletion"
+    ],
+    "query": "Google Play says I need a delete account URL",
+    "expected_behavior": [
+      "Checks whether the app has accounts before anything else",
+      "Covers both the in-app flow and the web page",
+      "Generates the delete_account page with save false first",
+      "Says where the URL goes in Play Console"
+    ]
+  }
+]

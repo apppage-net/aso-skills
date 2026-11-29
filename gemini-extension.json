@@ -1,0 +1,11 @@
+{
+  "name": "apppage-aso-skills",
+  "version": "1.0.0",
+  "description": "ASO and app launch skills for Google Play and the App Store, with live store data from the AppPage.net MCP server.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "apppage": {
+      "httpUrl": "https://apppage.net/mcp"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "keyword-rank-check"
+    ],
+    "query": "Where does com.duolingo rank for 'learn spanish' and 'language app' in US and DE?",
+    "expected_behavior": [
+      "Makes one search_apps call per keyword per country with limit 30",
+      "Reports positions with country and date; '\u2014' when not in the top 30, never an estimate",
+      "Shows the top competitor per keyword",
+      "Saves aso/ranks/<date>-<country>.csv when in a project"
+    ]
+  }
+]

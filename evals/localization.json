@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "localization"
+    ],
+    "query": "Which countries should I localize my meditation app for first, and what keywords in German?",
+    "expected_behavior": [
+      "Checks the translated main keyword with search_apps per candidate country",
+      "Verifies German keywords in the DE store instead of trusting translations",
+      "Mentions extra iOS keyword space from additionally indexed localizations, with a date caveat",
+      "Checks localized fields with scripts/check_metadata.py"
+    ]
+  }
+]

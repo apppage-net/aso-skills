@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "data-safety-check"
+    ],
+    "query": "Check my Google Play data safety form; the app uses AdMob and Firebase Analytics",
+    "expected_behavior": [
+      "Reads get_app_privacy for the declared data",
+      "Flags missing Device or other IDs shared for advertising when an ads SDK is present",
+      "Each finding has severity, evidence and a fix",
+      "States it is not legal advice"
+    ]
+  }
+]

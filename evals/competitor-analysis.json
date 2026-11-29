@@ -1,0 +1,14 @@
+[
+  {
+    "skills": [
+      "competitor-analysis"
+    ],
+    "query": "Who are my competitors and how do I beat them? App Store id 1286609883",
+    "expected_behavior": [
+      "Finds competitors from find_alternatives and from who ranks for the main keywords",
+      "Compares title pattern, rating and count, update date and model in one table",
+      "Builds a complaint map from competitors' 1-2 star reviews with counts and short quotes without names",
+      "Ends with evidence-based openings mapped to skills"
+    ]
+  }
+]
