@@ -33,7 +33,9 @@ Then connect the data source if your client did not get it from the plugin:
 claude mcp add --transport http apppage https://apppage.net/mcp
 ```
 
-Other clients (Cursor, VS Code, Windsurf, ChatGPT, Claude.ai): see
+In Claude.ai or ChatGPT, add the plugin instead:
+[Claude directory](https://claude.ai/directory/apppage-net) ·
+[ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6afc829ae1a8819198b8ce5f13504ddc). Other clients (Cursor, VS Code, Windsurf): see
 [apppage-mcp](https://github.com/apppage-net/apppage-mcp#connect).
 
 **Gemini CLI**
