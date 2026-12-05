@@ -1,7 +1,7 @@
 {
-  "name": "aso-skills",
+  "name": "apppage-aso-skills",
   "displayName": "ASO & App Launch Skills by AppPage.net",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "App Store Optimization and app launch skills for Google Play and the App Store, powered by live store data from the free AppPage.net MCP server: ASO audits, keyword ranks by country, metadata with character checks, competitors, reviews, top charts, localization, data safety and privacy labels, privacy policy, account deletion page and app-ads.txt.",
   "author": {
     "name": "AppPage.net",
@@ -10,6 +10,7 @@
   "homepage": "https://apppage.net/developers",
   "repository": "https://github.com/apppage-net/aso-skills",
   "license": "MIT",
+  "privacyPolicyUrl": "https://apppage.net/privacy",
   "keywords": [
     "aso",
     "aso skills",

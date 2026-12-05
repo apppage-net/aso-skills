@@ -6,16 +6,24 @@
   },
   "metadata": {
     "description": "ASO and app launch skills for Google Play and the App Store, with live store data from the AppPage.net MCP server.",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "plugins": [
     {
-      "name": "aso-skills",
+      "name": "apppage-aso-skills",
       "description": "20 ASO and app launch skills: audits, keyword ranks, metadata, competitors, reviews, charts, localization, data safety, privacy policy, account deletion and app-ads.txt. Live data from the free AppPage.net MCP server, no API key needed.",
       "source": "./",
       "homepage": "https://github.com/apppage-net/aso-skills",
       "license": "MIT",
-      "keywords": ["aso", "app-store", "google-play", "keywords", "metadata", "privacy-policy", "app-ads-txt"]
+      "keywords": [
+        "aso",
+        "app-store",
+        "google-play",
+        "keywords",
+        "metadata",
+        "privacy-policy",
+        "app-ads-txt"
+      ]
     }
   ]
 }

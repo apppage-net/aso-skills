@@ -18,7 +18,7 @@ privacy policy, account deletion page and app-ads.txt.
 
 ```
 /plugin marketplace add apppage-net/aso-skills
-/plugin install aso-skills@apppage
+/plugin install apppage-aso-skills@apppage
 ```
 
 **Any Agent Skills client (Claude Code, Codex, Cursor, others)**
